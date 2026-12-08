@@ -1,0 +1,458 @@
+{
+  "title": "LALA4 airport temperature forecast verification, 2026",
+  "source": "https://lala4.com",
+  "methodology": "https://lala4.com/en/methodology",
+  "period": {
+    "start": "2026-11-07",
+    "end": "2026-12-06",
+    "days": 30
+  },
+  "method": "Hourly forecast temperature from LALA4's 10-model ensemble median, compared against the official METAR observation for the same hour.",
+  "metrics": {
+    "mae_c": "Mean absolute error of forecast temperature vs METAR, degrees Celsius.",
+    "pct_within_1c": "Share of comparisons where the forecast was within +/-1 degC of the METAR observation, percent.",
+    "n_samples": "Number of hourly forecast-vs-METAR comparisons in the period."
+  },
+  "totals": {
+    "airports_with_stats": 43,
+    "airports_without_30d_stats": [
+      "RJTT",
+      "RKPK",
+      "ZHCC",
+      "ZSJN"
+    ],
+    "total_comparisons": 31404,
+    "mean_pct_within_1c": 63.0,
+    "median_pct_within_1c": 63.4,
+    "mean_mae_c": 0.95,
+    "airports_mae_under_1c": 25,
+    "airports_pct_within_1c_at_least_70": 12,
+    "airports_pct_within_1c_under_50": 5
+  },
+  "note": "Summary-level data only. No per-hour raw forecast or observation records are published in this dataset.",
+  "airports": [
+    {
+      "icao": "CYYZ",
+      "airport": "Toronto Pearson International Airport",
+      "city": "Toronto",
+      "country": "Canada",
+      "n_samples": 481,
+      "mae_c": 1.04,
+      "pct_within_1c": 63.4
+    },
+    {
+      "icao": "EDDM",
+      "airport": "Munich Airport",
+      "city": "Munich",
+      "country": "Germany",
+      "n_samples": 860,
+      "mae_c": 0.95,
+      "pct_within_1c": 64.2
+    },
+    {
+      "icao": "EFHK",
+      "airport": "Helsinki Airport",
+      "city": "Helsinki",
+      "country": "Finland",
+      "n_samples": 857,
+      "mae_c": 0.56,
+      "pct_within_1c": 85.6
+    },
+    {
+      "icao": "EGLC",
+      "airport": "London City Airport",
+      "city": "London",
+      "country": "United Kingdom",
+      "n_samples": 862,
+      "mae_c": 0.63,
+      "pct_within_1c": 79.0
+    },
+    {
+      "icao": "EGLL",
+      "airport": "London Heathrow Airport",
+      "city": "London",
+      "country": "United Kingdom",
+      "n_samples": 846,
+      "mae_c": 0.66,
+      "pct_within_1c": 76.8
+    },
+    {
+      "icao": "EHAM",
+      "airport": "Amsterdam Airport Schiphol",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "n_samples": 852,
+      "mae_c": 0.7,
+      "pct_within_1c": 78.1
+    },
+    {
+      "icao": "EPWA",
+      "airport": "Warsaw Chopin Airport",
+      "city": "Warsaw",
+      "country": "Poland",
+      "n_samples": 839,
+      "mae_c": 0.82,
+      "pct_within_1c": 71.0
+    },
+    {
+      "icao": "FACT",
+      "airport": "Cape Town International Airport",
+      "city": "Cape Town",
+      "country": "South Africa",
+      "n_samples": 439,
+      "mae_c": 0.8,
+      "pct_within_1c": 72.4
+    },
+    {
+      "icao": "KATL",
+      "airport": "Hartsfield-Jackson Atlanta International Airport",
+      "city": "Atlanta",
+      "country": "United States",
+      "n_samples": 794,
+      "mae_c": 0.92,
+      "pct_within_1c": 59.8
+    },
+    {
+      "icao": "KAUS",
+      "airport": "Austin-Bergstrom International Airport",
+      "city": "Austin",
+      "country": "United States",
+      "n_samples": 774,
+      "mae_c": 1.29,
+      "pct_within_1c": 47.3
+    },
+    {
+      "icao": "KBKF",
+      "airport": "Buckley Space Force Base",
+      "city": "Aurora",
+      "country": "United States",
+      "n_samples": 715,
+      "mae_c": 1.39,
+      "pct_within_1c": 45.5
+    },
+    {
+      "icao": "KDAL",
+      "airport": "Dallas Love Field",
+      "city": "Dallas",
+      "country": "United States",
+      "n_samples": 744,
+      "mae_c": 1.08,
+      "pct_within_1c": 53.8
+    },
+    {
+      "icao": "KHOU",
+      "airport": "William P. Hobby Airport",
+      "city": "Houston",
+      "country": "United States",
+      "n_samples": 775,
+      "mae_c": 1.04,
+      "pct_within_1c": 57.7
+    },
+    {
+      "icao": "KLAX",
+      "airport": "Los Angeles International Airport",
+      "city": "Los Angeles",
+      "country": "United States",
+      "n_samples": 795,
+      "mae_c": 1.0,
+      "pct_within_1c": 56.1
+    },
+    {
+      "icao": "KLGA",
+      "airport": "LaGuardia Airport",
+      "city": "New York",
+      "country": "United States",
+      "n_samples": 791,
+      "mae_c": 1.46,
+      "pct_within_1c": 46.1
+    },
+    {
+      "icao": "KMIA",
+      "airport": "Miami International Airport",
+      "city": "Miami",
+      "country": "United States",
+      "n_samples": 794,
+      "mae_c": 0.87,
+      "pct_within_1c": 64.7
+    },
+    {
+      "icao": "KORD",
+      "airport": "Chicago O'Hare International Airport",
+      "city": "Chicago",
+      "country": "United States",
+      "n_samples": 776,
+      "mae_c": 0.84,
+      "pct_within_1c": 63.4
+    },
+    {
+      "icao": "KSEA",
+      "airport": "Seattle-Tacoma International Airport",
+      "city": "Seattle",
+      "country": "United States",
+      "n_samples": 854,
+      "mae_c": 1.03,
+      "pct_within_1c": 55.5
+    },
+    {
+      "icao": "KSFO",
+      "airport": "San Francisco International Airport",
+      "city": "San Francisco",
+      "country": "United States",
+      "n_samples": 820,
+      "mae_c": 0.8,
+      "pct_within_1c": 66.1
+    },
+    {
+      "icao": "LFPB",
+      "airport": "Paris Le Bourget Airport",
+      "city": "Paris",
+      "country": "France",
+      "n_samples": 810,
+      "mae_c": 0.73,
+      "pct_within_1c": 72.6
+    },
+    {
+      "icao": "LLBG",
+      "airport": "Ben Gurion Airport",
+      "city": "Tel Aviv",
+      "country": "Israel",
+      "n_samples": 851,
+      "mae_c": 0.81,
+      "pct_within_1c": 69.8
+    },
+    {
+      "icao": "LTAC",
+      "airport": "Esenboga Airport",
+      "city": "Ankara",
+      "country": "Turkiye",
+      "n_samples": 868,
+      "mae_c": 1.0,
+      "pct_within_1c": 64.9
+    },
+    {
+      "icao": "LTFM",
+      "airport": "Istanbul Airport",
+      "city": "Istanbul",
+      "country": "Turkiye",
+      "n_samples": 857,
+      "mae_c": 0.95,
+      "pct_within_1c": 62.2
+    },
+    {
+      "icao": "MMMX",
+      "airport": "Mexico City International Airport",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "n_samples": 716,
+      "mae_c": 1.08,
+      "pct_within_1c": 51.7
+    },
+    {
+      "icao": "MPMG",
+      "airport": "Albrook \"Marcos A. Gelabert\" International Airport",
+      "city": "Panama City",
+      "country": "Panama",
+      "n_samples": 428,
+      "mae_c": 0.73,
+      "pct_within_1c": 76.6
+    },
+    {
+      "icao": "NZWN",
+      "airport": "Wellington Airport",
+      "city": "Wellington",
+      "country": "New Zealand",
+      "n_samples": 880,
+      "mae_c": 0.82,
+      "pct_within_1c": 66.7
+    },
+    {
+      "icao": "OEJN",
+      "airport": "King Abdulaziz International Airport",
+      "city": "Jeddah",
+      "country": "Saudi Arabia",
+      "n_samples": 401,
+      "mae_c": 0.73,
+      "pct_within_1c": 71.3
+    },
+    {
+      "icao": "RCSS",
+      "airport": "Taipei Songshan Airport",
+      "city": "Taipei",
+      "country": "Taiwan",
+      "n_samples": 755,
+      "mae_c": 0.79,
+      "pct_within_1c": 71.7
+    },
+    {
+      "icao": "RJTT",
+      "airport": "Tokyo Haneda Airport",
+      "city": "Tokyo",
+      "country": "Japan",
+      "n_samples": null,
+      "mae_c": null,
+      "pct_within_1c": null
+    },
+    {
+      "icao": "RKPK",
+      "airport": "Gimhae International Airport",
+      "city": "Busan",
+      "country": "South Korea",
+      "n_samples": null,
+      "mae_c": null,
+      "pct_within_1c": null
+    },
+    {
+      "icao": "RKSI",
+      "airport": "Incheon International Airport",
+      "city": "Seoul",
+      "country": "South Korea",
+      "n_samples": 807,
+      "mae_c": 0.88,
+      "pct_within_1c": 65.8
+    },
+    {
+      "icao": "RPLL",
+      "airport": "Ninoy Aquino International Airport",
+      "city": "Manila",
+      "country": "Philippines",
+      "n_samples": 390,
+      "mae_c": 0.75,
+      "pct_within_1c": 73.1
+    },
+    {
+      "icao": "SAEZ",
+      "airport": "Ministro Pistarini International Airport (Ezeiza)",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "n_samples": 432,
+      "mae_c": 1.21,
+      "pct_within_1c": 50.5
+    },
+    {
+      "icao": "SBGR",
+      "airport": "Sao Paulo/Guarulhos International Airport",
+      "city": "Sao Paulo",
+      "country": "Brazil",
+      "n_samples": 468,
+      "mae_c": 1.13,
+      "pct_within_1c": 59.6
+    },
+    {
+      "icao": "UUWW",
+      "airport": "Vnukovo International Airport",
+      "city": "Moscow",
+      "country": "Russia",
+      "n_samples": 1204,
+      "mae_c": 0.62,
+      "pct_within_1c": 81.3
+    },
+    {
+      "icao": "VHHH",
+      "airport": "Hong Kong International Airport",
+      "city": "Hong Kong",
+      "country": "China",
+      "n_samples": 838,
+      "mae_c": 0.97,
+      "pct_within_1c": 58.4
+    },
+    {
+      "icao": "WMKK",
+      "airport": "Kuala Lumpur International Airport",
+      "city": "Kuala Lumpur",
+      "country": "Malaysia",
+      "n_samples": 829,
+      "mae_c": 1.1,
+      "pct_within_1c": 55.2
+    },
+    {
+      "icao": "WSSS",
+      "airport": "Singapore Changi Airport",
+      "city": "Singapore",
+      "country": "Singapore",
+      "n_samples": 818,
+      "mae_c": 0.92,
+      "pct_within_1c": 61.4
+    },
+    {
+      "icao": "ZBAA",
+      "airport": "Beijing Capital International Airport",
+      "city": "Beijing",
+      "country": "China",
+      "n_samples": 825,
+      "mae_c": 1.58,
+      "pct_within_1c": 39.6
+    },
+    {
+      "icao": "ZGGG",
+      "airport": "Guangzhou Baiyun International Airport",
+      "city": "Guangzhou",
+      "country": "China",
+      "n_samples": 824,
+      "mae_c": 1.02,
+      "pct_within_1c": 55.2
+    },
+    {
+      "icao": "ZHCC",
+      "airport": "Zhengzhou Xinzheng International Airport",
+      "city": "Zhengzhou",
+      "country": "China",
+      "n_samples": null,
+      "mae_c": null,
+      "pct_within_1c": null
+    },
+    {
+      "icao": "ZHHH",
+      "airport": "Wuhan Tianhe International Airport",
+      "city": "Wuhan",
+      "country": "China",
+      "n_samples": 392,
+      "mae_c": 1.02,
+      "pct_within_1c": 57.9
+    },
+    {
+      "icao": "ZSJN",
+      "airport": "Jinan Yaoqiang International Airport",
+      "city": "Jinan",
+      "country": "China",
+      "n_samples": null,
+      "mae_c": null,
+      "pct_within_1c": null
+    },
+    {
+      "icao": "ZSPD",
+      "airport": "Shanghai Pudong International Airport",
+      "city": "Shanghai",
+      "country": "China",
+      "n_samples": 839,
+      "mae_c": 0.89,
+      "pct_within_1c": 63.6
+    },
+    {
+      "icao": "ZSQD",
+      "airport": "Qingdao Jiaodong International Airport",
+      "city": "Qingdao",
+      "country": "China",
+      "n_samples": 391,
+      "mae_c": 0.85,
+      "pct_within_1c": 68.5
+    },
+    {
+      "icao": "ZUCK",
+      "airport": "Chongqing Jiangbei International Airport",
+      "city": "Chongqing",
+      "country": "China",
+      "n_samples": 394,
+      "mae_c": 1.01,
+      "pct_within_1c": 58.6
+    },
+    {
+      "icao": "ZUUU",
+      "airport": "Chengdu Shuangliu International Airport",
+      "city": "Chengdu",
+      "country": "China",
+      "n_samples": 719,
+      "mae_c": 1.23,
+      "pct_within_1c": 47.0
+    }
+  ]
+}

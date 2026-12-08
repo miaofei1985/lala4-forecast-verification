@@ -1,0 +1,48 @@
+icao,airport,city,country,n_samples,mae_c,pct_within_1c
+CYYZ,Toronto Pearson International Airport,Toronto,Canada,481,1.04,63.4
+EDDM,Munich Airport,Munich,Germany,860,0.95,64.2
+EFHK,Helsinki Airport,Helsinki,Finland,857,0.56,85.6
+EGLC,London City Airport,London,United Kingdom,862,0.63,79.0
+EGLL,London Heathrow Airport,London,United Kingdom,846,0.66,76.8
+EHAM,Amsterdam Airport Schiphol,Amsterdam,Netherlands,852,0.7,78.1
+EPWA,Warsaw Chopin Airport,Warsaw,Poland,839,0.82,71.0
+FACT,Cape Town International Airport,Cape Town,South Africa,439,0.8,72.4
+KATL,Hartsfield-Jackson Atlanta International Airport,Atlanta,United States,794,0.92,59.8
+KAUS,Austin-Bergstrom International Airport,Austin,United States,774,1.29,47.3
+KBKF,Buckley Space Force Base,Aurora,United States,715,1.39,45.5
+KDAL,Dallas Love Field,Dallas,United States,744,1.08,53.8
+KHOU,William P. Hobby Airport,Houston,United States,775,1.04,57.7
+KLAX,Los Angeles International Airport,Los Angeles,United States,795,1.0,56.1
+KLGA,LaGuardia Airport,New York,United States,791,1.46,46.1
+KMIA,Miami International Airport,Miami,United States,794,0.87,64.7
+KORD,Chicago O'Hare International Airport,Chicago,United States,776,0.84,63.4
+KSEA,Seattle-Tacoma International Airport,Seattle,United States,854,1.03,55.5
+KSFO,San Francisco International Airport,San Francisco,United States,820,0.8,66.1
+LFPB,Paris Le Bourget Airport,Paris,France,810,0.73,72.6
+LLBG,Ben Gurion Airport,Tel Aviv,Israel,851,0.81,69.8
+LTAC,Esenboga Airport,Ankara,Turkiye,868,1.0,64.9
+LTFM,Istanbul Airport,Istanbul,Turkiye,857,0.95,62.2
+MMMX,Mexico City International Airport,Mexico City,Mexico,716,1.08,51.7
+MPMG,"Albrook ""Marcos A. Gelabert"" International Airport",Panama City,Panama,428,0.73,76.6
+NZWN,Wellington Airport,Wellington,New Zealand,880,0.82,66.7
+OEJN,King Abdulaziz International Airport,Jeddah,Saudi Arabia,401,0.73,71.3
+RCSS,Taipei Songshan Airport,Taipei,Taiwan,755,0.79,71.7
+RJTT,Tokyo Haneda Airport,Tokyo,Japan,,,
+RKPK,Gimhae International Airport,Busan,South Korea,,,
+RKSI,Incheon International Airport,Seoul,South Korea,807,0.88,65.8
+RPLL,Ninoy Aquino International Airport,Manila,Philippines,390,0.75,73.1
+SAEZ,Ministro Pistarini International Airport (Ezeiza),Buenos Aires,Argentina,432,1.21,50.5
+SBGR,Sao Paulo/Guarulhos International Airport,Sao Paulo,Brazil,468,1.13,59.6
+UUWW,Vnukovo International Airport,Moscow,Russia,1204,0.62,81.3
+VHHH,Hong Kong International Airport,Hong Kong,China,838,0.97,58.4
+WMKK,Kuala Lumpur International Airport,Kuala Lumpur,Malaysia,829,1.1,55.2
+WSSS,Singapore Changi Airport,Singapore,Singapore,818,0.92,61.4
+ZBAA,Beijing Capital International Airport,Beijing,China,825,1.58,39.6
+ZGGG,Guangzhou Baiyun International Airport,Guangzhou,China,824,1.02,55.2
+ZHCC,Zhengzhou Xinzheng International Airport,Zhengzhou,China,,,
+ZHHH,Wuhan Tianhe International Airport,Wuhan,China,392,1.02,57.9
+ZSJN,Jinan Yaoqiang International Airport,Jinan,China,,,
+ZSPD,Shanghai Pudong International Airport,Shanghai,China,839,0.89,63.6
+ZSQD,Qingdao Jiaodong International Airport,Qingdao,China,391,0.85,68.5
+ZUCK,Chongqing Jiangbei International Airport,Chongqing,China,394,1.01,58.6
+ZUUU,Chengdu Shuangliu International Airport,Chengdu,China,719,1.23,47.0
